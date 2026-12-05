@@ -1,0 +1,162 @@
+/* ==========================================================================
+   FrameLens Design Token System
+   Supports seamless Dark (default) and Light modes via [data-theme]
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Core Backgrounds */
+  --bg-canvas: #070a10;
+  --bg-elevated: #0d121c;
+  --bg-surface: #121926;
+  --bg-surface-hover: #182233;
+  --bg-subtle: rgba(148, 163, 184, 0.06);
+  --bg-glass: rgba(13, 18, 28, 0.82);
+  --bg-overlay: rgba(4, 7, 13, 0.78);
+
+  /* Text Hierarchy */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #070a10;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(148, 163, 184, 0.2);
+  --border-strong: rgba(148, 163, 184, 0.34);
+
+  /* Brand & Accent */
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #0ea5e9;
+  --accent-secondary: #3b82f6;
+  --accent-soft: rgba(56, 189, 248, 0.12);
+  --accent-border: rgba(56, 189, 248, 0.35);
+  --accent-glow: 0 0 28px rgba(56, 189, 248, 0.16);
+  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+
+  /* Semantic Status */
+  --success: #10b981;
+  --success-soft: rgba(16, 185, 129, 0.13);
+  --success-border: rgba(16, 185, 129, 0.32);
+
+  --warning: #f59e0b;
+  --warning-soft: rgba(245, 158, 11, 0.13);
+  --warning-border: rgba(245, 158, 11, 0.34);
+
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  --danger-border: rgba(239, 68, 68, 0.34);
+
+  --info: #60a5fa;
+  --info-soft: rgba(96, 165, 250, 0.13);
+  --info-border: rgba(96, 165, 250, 0.32);
+
+  /* Platform Badges */
+  --youtube-color: #f87171;
+  --youtube-soft: rgba(239, 68, 68, 0.12);
+  --youtube-border: rgba(239, 68, 68, 0.3);
+
+  --dataset-color: #38bdf8;
+  --dataset-soft: rgba(56, 189, 248, 0.12);
+  --dataset-border: rgba(56, 189, 248, 0.3);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.6);
+
+  /* Grid / Hero Pattern */
+  --grid-line: rgba(148, 163, 184, 0.06);
+  --graph-dot: #1e293b;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core Backgrounds */
+  --bg-canvas: #f8fafc;
+  --bg-elevated: #ffffff;
+  --bg-surface: #f1f5f9;
+  --bg-surface-hover: #e2e8f0;
+  --bg-subtle: rgba(15, 23, 42, 0.04);
+  --bg-glass: rgba(255, 255, 255, 0.86);
+  --bg-overlay: rgba(15, 23, 42, 0.45);
+
+  /* Text Hierarchy */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-default: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(15, 23, 42, 0.24);
+
+  /* Brand & Accent */
+  --accent-primary: #0284c7;
+  --accent-primary-hover: #0369a1;
+  --accent-secondary: #2563eb;
+  --accent-soft: rgba(2, 132, 199, 0.1);
+  --accent-border: rgba(2, 132, 199, 0.28);
+  --accent-glow: 0 4px 20px rgba(2, 132, 199, 0.14);
+  --accent-gradient: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+
+  /* Semantic Status */
+  --success: #059669;
+  --success-soft: rgba(5, 150, 105, 0.1);
+  --success-border: rgba(5, 150, 105, 0.26);
+
+  --warning: #d97706;
+  --warning-soft: rgba(217, 119, 6, 0.1);
+  --warning-border: rgba(217, 119, 6, 0.28);
+
+  --danger: #dc2626;
+  --danger-soft: rgba(220, 38, 38, 0.09);
+  --danger-border: rgba(220, 38, 38, 0.26);
+
+  --info: #2563eb;
+  --info-soft: rgba(37, 99, 235, 0.1);
+  --info-border: rgba(37, 99, 235, 0.26);
+
+  /* Platform Badges */
+  --youtube-color: #dc2626;
+  --youtube-soft: rgba(220, 38, 38, 0.08);
+  --youtube-border: rgba(220, 38, 38, 0.24);
+
+  --dataset-color: #0284c7;
+  --dataset-soft: rgba(2, 132, 199, 0.08);
+  --dataset-border: rgba(2, 132, 199, 0.24);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 44px rgba(15, 23, 42, 0.14);
+
+  /* Grid / Hero Pattern */
+  --grid-line: rgba(15, 23, 42, 0.05);
+  --graph-dot: #cbd5e1;
+}
+
+/* Typography & Layout Scale */
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  --transition-fast: 150ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 440ms cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --sidebar-width: 248px;
+  --topbar-height: 64px;
+}

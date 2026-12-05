@@ -1,0 +1,391 @@
+/* Dataset Manager Styles */
+
+.fl-dataset-summary {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.875rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .fl-dataset-summary {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.fl-dataset-stat {
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.fl-dataset-stat-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.fl-dataset-stat-val {
+  font-size: 1.375rem;
+  font-weight: 800;
+}
+
+/* Toolbar */
+.fl-dataset-toolbar {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 900px) {
+  .fl-dataset-toolbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.fl-dataset-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.fl-dataset-controls .fl-select {
+  width: auto;
+  min-width: 145px;
+}
+
+.fl-view-toggle {
+  display: inline-flex;
+  gap: 0.25rem;
+  padding: 0.2rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.fl-view-toggle .fl-icon-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+}
+
+.fl-view-toggle .fl-icon-btn.active {
+  background-color: var(--bg-elevated);
+  color: var(--accent-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Grid & Cards */
+.fl-asset-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .fl-asset-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .fl-asset-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.fl-asset-card {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.fl-asset-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.fl-asset-id {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.fl-asset-title {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.35;
+  word-break: break-word;
+}
+
+.fl-asset-meta-box {
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.fl-asset-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4375rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.fl-asset-url-row {
+  font-size: 0.75rem;
+  overflow: hidden;
+}
+
+.fl-asset-ext-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--accent-primary);
+  text-decoration: none;
+  max-width: 100%;
+}
+
+.fl-asset-ext-link span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fl-asset-ext-link:hover {
+  text-decoration: underline;
+}
+
+.fl-asset-internal {
+  color: var(--text-muted);
+}
+
+.fl-asset-card-foot {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.fl-asset-vec-tag {
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+}
+
+/* Table View */
+.fl-asset-table-wrap {
+  overflow-x: auto;
+}
+
+.fl-asset-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.fl-asset-table th {
+  text-align: left;
+  padding: 0.875rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+}
+
+.fl-asset-table td {
+  padding: 0.875rem 1rem;
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.fl-asset-table tr:last-child td {
+  border-bottom: none;
+}
+
+.fl-table-title {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Empty State */
+.fl-dataset-empty {
+  padding: 3.5rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fl-dataset-empty-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  background-color: var(--accent-soft);
+  color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fl-dataset-empty h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.fl-dataset-empty p {
+  margin: 0 0 0.5rem;
+  max-width: 440px;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* Registration Modal */
+.fl-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.fl-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.fl-modal-dropzone {
+  border: 2px dashed var(--border-default);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.fl-modal-dropzone:hover,
+.fl-modal-dropzone.dragging {
+  border-color: var(--accent-primary);
+  background-color: var(--accent-soft);
+}
+
+.fl-modal-dropzone.has-file {
+  border-style: solid;
+  border-color: var(--accent-border);
+}
+
+.fl-modal-drop-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.fl-modal-file-preview {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.fl-modal-file-preview img {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.fl-modal-file-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.fl-modal-file-size {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.fl-modal-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-primary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.fl-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.625rem;
+  margin-top: 0.25rem;
+}
+
+/* Local Folder Bar */
+.fl-folder-bar {
+  padding: 0.875rem 1.125rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  border-color: var(--accent-border);
+}
+
+.fl-folder-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.fl-folder-bar-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.fl-folder-bar-path {
+  font-size: 0.8125rem;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+/* Paint & Layout Containment */
+.fl-asset-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 210px;
+}
